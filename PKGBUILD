@@ -4,8 +4,8 @@
 
 _pkgname=browser-beta
 pkgname=yandex-${_pkgname}
-pkgver=26.11.1.1110_1
-_pkgver=26.11.1.1110-1
+pkgver=26.12.1.2534_1
+_pkgver=26.12.1.2534-1
 pkgrel=1
 #epoch=1
 
@@ -29,7 +29,7 @@ provides=(yandex-browser-beta)
 conflicts=(yandex-browser-beta)
 
 source=("${pkgname}-${pkgver}.deb::http://repo.yandex.ru/yandex-browser/deb/pool/main/y/yandex-browser-beta/yandex-browser-beta_${_pkgver}_amd64.deb")
-sha256sums=("6125c4d3bb607b42807936dd0f3a64ab6617ca191525c7c0d89cb52c6578386b")
+sha256sums=("cea05bfa51d7b7dec7e41030ce3c8b946c9846bdd93e239776997bc6d1ac86c4")
 install=yandex-browser.install
 
 prepare() {

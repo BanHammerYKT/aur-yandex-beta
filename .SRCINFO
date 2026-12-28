@@ -1,6 +1,6 @@
 pkgbase = yandex-browser-beta
 	pkgdesc = The web browser from Yandex. Yandex Browser is a browser that combines a minimal design with sophisticated technology to make the web faster, safer, and easier.
-	pkgver = 26.12.1.2534_1
+	pkgver = 26.12.1.2548_1
 	pkgrel = 1
 	url = https://browser.yandex.com
 	install = yandex-browser.install
@@ -25,6 +25,6 @@ pkgbase = yandex-browser-beta
 	conflicts = yandex-browser-beta
 	options = !strip
 	source = yandex-browser-beta-25.2.1.799_1.deb::http://repo.yandex.ru/yandex-browser/deb/pool/main/y/yandex-browser-beta/yandex-browser-beta_25.2.1.799-1_amd64.deb
-	sha256sums = cea05bfa51d7b7dec7e41030ce3c8b946c9846bdd93e239776997bc6d1ac86c4
+	sha256sums = 0014c8bdef75d3be172bd29657ed9c1503dfaf02b9cb982fe3e119a63eea4771
 
 pkgname = yandex-browser-beta
